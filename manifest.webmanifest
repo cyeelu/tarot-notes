@@ -1,0 +1,6 @@
+{
+ "name":"星圖筆記・塔羅牌標註","short_name":"星圖筆記",
+ "lang":"zh-Hant","id":"./","start_url":"./","scope":"./",
+ "display":"standalone","background_color":"#f2f0ea","theme_color":"#183832",
+ "icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]
+}
